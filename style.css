@@ -1,0 +1,175 @@
+ *{
+  font-family: "Merienda", cursive;
+  font-optical-sizing: auto;
+
+  
+ }
+ 
+ .first-page{
+  text-align: center;
+  height: 500px;
+  background-image: url(ux-designer-portfolios-59442fc10a13700c71c7e7f0951416fe.png);
+  background-color: #FBF5DE;
+  
+}
+
+.name{
+  position: relative;
+  top: 150px;
+  color: #FFFCFB;
+}
+
+h1{
+  font-size: 50px;
+}
+
+.profile-pic{
+  height:300px;
+  margin: 50px; 
+}
+ 
+.profile-page{
+  text-align: center;
+  background-color: #FCF8DD;
+}
+
+h2{
+  font-size: 40px;
+  margin-bottom: 60px;
+  margin-top: 70px;
+  color: #4A9782;
+  text-align: center;
+
+}
+
+.intro{
+  margin: 50px 100px 50px 100px;
+  padding-bottom: 90px;
+}
+
+.coding-img {
+  text-align: center;
+}
+
+.skills-page{
+  display: grid;
+  grid-template-columns: 50% 50%;
+  grid-template-rows: 60% 40% ;
+}
+
+ .travel-image{
+  text-align: center;
+  margin-top: 100px;
+}
+
+.main-skills{
+
+  text-align: center;
+}
+
+.hobbie{
+  text-align: center;
+}
+
+.page-3{
+  text-align: center;
+  margin-top: 200px;
+  padding-top: 50px;
+  padding-bottom: 100px;
+  background-color: #FFD8D8;
+}
+
+.tought{
+  margin-bottom: 70px;
+}
+
+.btn{
+  margin-top: 100px;
+  padding: 15px;
+  font-size: 20px;
+}
+
+.footer{
+  background-color: #4682A9;
+  height: 200px;
+  padding-top: 50px;
+}
+
+@media (max-width: 768px) {
+  .first-page {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .name {
+    top: 80px;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .profile-pic {
+    height: 200px;
+    margin: 20px auto;
+    display: block;
+  }
+
+  .intro {
+    margin: 20px;
+    padding-bottom: 40px;
+  }
+
+  h2 {
+    font-size: 30px;
+    margin: 40px 0 30px 0;
+  }
+
+  .skills-page {
+    display: block;
+    text-align: center;
+  }
+
+  .coding-img img,
+  .travel-image img {
+    width: 80%;
+    height: auto;
+    margin-bottom: 20px;
+  }
+
+  .main-skills ul {
+    list-style-type: none;
+    padding: 0;
+  }
+
+  .main-skills li {
+    margin-bottom: 10px;
+  }
+
+  .page-3 {
+    margin-top: 100px;
+    padding: 30px 15px;
+  }
+
+  .btn {
+    margin-top: 40px;
+    width: 80%;
+    font-size: 18px;
+  }
+
+  .footer ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer li {
+    margin: 10px 0;
+  }
+
+  .footer {
+    padding: 30px 10px;
+    height: fit-content;
+  }
+}
